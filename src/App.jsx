@@ -8,7 +8,14 @@ const App = () => {
 
       <h1>HII My name is nazia </h1>
       <button>nazia</button>
+
       <button>hello button three branch</button>
+
+      <button>nazia</button>
+      <button>nazz</button>
+      <button>noor</button>
+      
+
 
      
 
