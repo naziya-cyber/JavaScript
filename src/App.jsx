@@ -1,12 +1,13 @@
 
 import React from 'react'
+import Footer from './Footer'
 
 const App = () => {
   return (
     <div>
      <div className="bg-blue-500 height">
-
       <h1>HII My name is nazia </h1>
+
       <button>nazia</button>
 
       <button>hello button three branch</button>
@@ -19,7 +20,11 @@ const App = () => {
 
      
 
+
+
      </div>
+     <Footer></Footer>
+
     </div>
   )
 }
